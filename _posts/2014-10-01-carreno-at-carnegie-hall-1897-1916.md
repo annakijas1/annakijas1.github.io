@@ -6,4 +6,4 @@ description:
 permalink: /carreno-at-carnegie-hall-1897-1916/
 ---
 
-This blog post is available in the Wayback Machine: [https://web.archive.org/web/20190718134148/https://www.annakijas.com/carreno-at-carnegie-hall-1897-1916/](https://web.archive.org/web/20190718134148/https://www.annakijas.com/carreno-at-carnegie-hall-1897-1916/).
+This blog post is available in the Wayback Machine: [https://web.archive.org/web/20190718134148/https://www.annakijas.com/carreno-at-carnegie-hall-1897-1916/](https://web.archive.org/web/20190718134148/https://www.annakijas.com/carreno-at-carnegie-hall-1897-1916/)
